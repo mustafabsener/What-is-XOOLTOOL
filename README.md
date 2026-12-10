@@ -9,9 +9,9 @@
 <br />
 
 <p align="center">
-  <a href="https://tool.xool.net"><img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/btn-tool.svg?v=2" height="40" alt="tool.xool.net" /></a>
+  <a href="https://tool.xool.net"><img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/btn-tool.svg?v=3" height="42" alt="tool.xool.net" /></a>
   &nbsp;&nbsp;
-  <a href="https://xool.net"><img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/btn-xool.svg?v=2" height="40" alt="xool.net" /></a>
+  <a href="https://xool.net"><img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/btn-xool.svg?v=3" height="42" alt="xool.net" /></a>
 </p>
 
 <p align="center">
@@ -135,9 +135,9 @@ Hardware intellectual property is irreplaceable. **XOOL TOOL** is designed from 
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-light.svg?v=2" />
-  <img alt="Why We Don't Publish XOOL TOOL — $2,500+ AI Investment, 400+ Real-World Scans, 1,000+ Broken STLs" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg?v=2" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-light.svg?v=3" />
+  <img alt="Why We Don't Publish XOOL TOOL — $3,000+ AI Investment, 400+ Real-World Scans, 1,000+ Broken STLs" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg?v=3" width="100%" />
 </picture>
 </div>
 
@@ -146,7 +146,7 @@ Hardware intellectual property is irreplaceable. **XOOL TOOL** is designed from 
 > [!WARNING]
 > **Closed-Source & Personal-Use Notice — Please Read**
 >
-> - **Over \$2,500+ USD in Direct AI R&D Investment:** Building and continuously advancing **XOOL TOOL** into a professional-grade engineering pipeline has already required **more than \$2,500+ USD in direct AI development and compute costs** — and active development continues every single day.
+> - **Over \$3,000+ USD in Direct AI R&D Investment:** Building and continuously advancing **XOOL TOOL** into a professional-grade engineering pipeline has already required **more than \$3,000+ USD in direct AI development and compute costs** — and active development continues every single day.
 > - **Multi-Model Frontier AI Engineering:** To engineer, benchmark, and refine this pipeline at an industrial standard, specialized sub-models across leading AI ecosystems — including **ChatGPT**, **Claude**, **Gemini**, **DeepSeek**, **Grok**, **Qwen**, **Llama**, **Kimi**, **GLM**, and **MiniMax** — have been, and continue to be, actively utilized.
 > - **Battle-Tested on Real-World Data:** The system has been — and continues to be — continuously optimized and stress-tested across **400+ real-world 3D scan datasets** and **1,000+ corrupted / broken STL files**.
 > - **Protecting Earned Craftsmanship:** After pouring substantial personal capital, extensive research, and relentless effort into creating an instrument of this caliber, releasing it for free — allowing others to access, clone, or capitalize on it effortlessly without putting in the work — is intentionally off the table.
