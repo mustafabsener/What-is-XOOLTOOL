@@ -131,13 +131,26 @@ Hardware intellectual property is irreplaceable. **XOOL TOOL** is designed from 
   <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Proprietary Notice
+## Why Is XOOL TOOL Not Open Source?
 
-> **Intellectual Property & Repository Scope**
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-light.svg" />
+  <img alt="Private In-House Engineering Instrument — Not Open Source, Not For Sale, Not For Rent" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg" width="100%" />
+</picture>
+</div>
+
+<br />
+
+> [!WARNING]
+> **Closed-Source & Personal-Use Notice — Please Read**
 >
-> **XOOL TOOL** is a proprietary, closed-source software platform actively developed under [**XOOL**](https://xool.net). Its core engines, internal geometry pipelines, and AI orchestration systems are maintained in private repositories.
+> - **Significant R&D & Financial Investment:** Designing, engineering, and continuously advancing **XOOL TOOL** has already required **over $1,000+ USD in direct AI development and compute expenditures**, alongside hundreds of hours of dedicated independent engineering — and active development continues every day.
+> - **Why It Is Not Released for Free:** After investing substantial personal capital, research, and relentless effort to build an industrial-grade platform of this caliber, releasing it as free open-source software — allowing others to access, replicate, or benefit from that work without contributing a fraction of the effort — is intentionally off the table.
+> - **Not for Sale · Not for Rent · Personal Use Only:** **XOOL TOOL** is **not** a commercial product. It is **not for sale, not available for rent, and not open to licensing or subscription**. The software exists strictly as a **private, personal in-house engineering instrument** built for my own workflows under [**XOOL**](https://xool.net).
 >
-> This public repository exists exclusively as an **official executive overview and visual showroom** introducing the vision, capabilities, and direction of **XOOL TOOL**.
+> *This repository serves exclusively as a public showcase introducing the vision and architecture of the project — no source code, binaries, or access licenses are distributed here.*
 
 <br />
 
