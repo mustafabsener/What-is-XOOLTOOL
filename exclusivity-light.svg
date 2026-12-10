@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="196" viewBox="0 0 1280 196" role="img" aria-label="Private In-House Engineering Instrument — Not Open Source, Not For Sale or Rent">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="214" viewBox="0 0 1280 214" role="img" aria-label="Private In-House Engineering Instrument — Not Open Source, Not For Sale or Rent">
   <title>Private In-House Engineering Instrument — Personal Use Only</title>
   <defs>
     <style>
@@ -39,7 +39,7 @@
     </clipPath>
   </defs>
 
-  <rect x="2" y="2" width="1276" height="192" rx="16" fill="url(#exBg)" stroke="#ff7900" stroke-opacity="0.72" stroke-width="1.8"/>
+  <rect x="2" y="2" width="1276" height="210" rx="16" fill="url(#exBg)" stroke="#ff7900" stroke-opacity="0.72" stroke-width="1.8"/>
   <rect x="24" y="12" width="1232" height="3.5" rx="1.75" fill="url(#exRail)"/>
   <g clip-path="url(#exTopClip)">
     <rect class="warn-rail" x="0" y="12" width="240" height="3.5" fill="url(#exGlint)"/>
@@ -47,28 +47,31 @@
 
   <!-- Left Lock Emblem -->
   <g transform="translate(46, 52)">
-    <rect x="0" y="0" width="76" height="92" rx="14" fill="#ff7900" fill-opacity="0.11" stroke="#ff7900" stroke-width="1.5"/>
-    <rect x="21" y="42" width="34" height="28" rx="6" fill="#ff7900" fill-opacity="0.24" stroke="#ff9a2e" stroke-width="2"/>
-    <path d="M27,42 L27,31 A11,11 0 0,1 49,31 L49,42" fill="none" stroke="#ff7900" stroke-width="2.4" stroke-linecap="round"/>
-    <circle class="seal-pulse" cx="38" cy="56" r="4" fill="#fff4e6"/>
+    <rect x="0" y="0" width="76" height="110" rx="14" fill="#ff7900" fill-opacity="0.11" stroke="#ff7900" stroke-width="1.5"/>
+    <rect x="21" y="50" width="34" height="28" rx="6" fill="#ff7900" fill-opacity="0.24" stroke="#ff9a2e" stroke-width="2"/>
+    <path d="M27,50 L27,39 A11,11 0 0,1 49,39 L49,50" fill="none" stroke="#ff7900" stroke-width="2.4" stroke-linecap="round"/>
+    <circle class="seal-pulse" cx="38" cy="64" r="4" fill="#fff4e6"/>
   </g>
 
   <!-- Center Statement -->
-  <text x="148" y="64" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#e06500">ATTENTION  ·  CLOSED-SOURCE &amp; EXCLUSIVE IN-HOUSE TOOLING</text>
-  <text x="148" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" font-weight="700" fill="#212222">Not Open Source. Not For Sale. Not For Rent. <tspan fill="#ff7900">Personal Use Only.</tspan></text>
-  <text x="148" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.8" fill="#3f3832">Backed by $1,000+ USD in dedicated AI R&amp;D compute and continuous solo engineering investment —</text>
-  <text x="148" y="145" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.8" fill="#6b5e53">built strictly for internal workflows rather than free public distribution or commercial licensing.</text>
+  <text x="148" y="56" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#e06500">ATTENTION  ·  CLOSED-SOURCE &amp; EXCLUSIVE IN-HOUSE TOOLING</text>
+  <text x="148" y="88" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" font-weight="700" fill="#212222">Not Open Source. Not For Sale. Not For Rent. <tspan fill="#ff7900">Personal Use Only.</tspan></text>
+  <text x="148" y="116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.8" fill="#3f3832">Backed by $1,000+ USD in dedicated AI R&amp;D compute and continuous independent engineering —</text>
+  <text x="148" y="137" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.8" fill="#6b5e53">built strictly for internal workflows rather than free public distribution or commercial licensing.</text>
 
-  <!-- Bottom Status Pills -->
+  <!-- Clean Dedicated Pill Row -->
   <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700">
-    <rect x="828" y="144" width="142" height="26" rx="6" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1"/>
-    <text x="899" y="161" text-anchor="middle" fill="#b84d00">$1,000+ AI R&amp;D</text>
+    <rect x="148" y="156" width="174" height="26" rx="6" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1"/>
+    <text x="235" y="173" text-anchor="middle" fill="#b84d00">$1,000+ AI R&amp;D INVESTED</text>
 
-    <rect x="980" y="144" width="154" height="26" rx="6" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1"/>
-    <text x="1057" y="161" text-anchor="middle" fill="#b84d00">NOT FOR SALE / RENT</text>
+    <rect x="334" y="156" width="182" height="26" rx="6" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1"/>
+    <text x="425" y="173" text-anchor="middle" fill="#b84d00">NOT FOR SALE OR RENT</text>
+
+    <rect x="528" y="156" width="178" height="26" rx="6" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1"/>
+    <text x="617" y="173" text-anchor="middle" fill="#b84d00">PERSONAL IN-HOUSE USE</text>
   </g>
 
-  <g transform="translate(1152, 42) scale(0.088)">
+  <g transform="translate(1156, 52) scale(0.088)">
     <path fill="#212222" d="M293.84,330.31q-33.31,7.84-61.62,17.96l22.34,33.43c36,19.29,61.52,55.68,65.61,98.25l88.85,133.01h192.63l-207.74-311.02C364.16,311.96,330.9,321.59,293.84,330.31Z"/>
     <path fill="#212222" d="M238.97,75.28c1.05-.22,2.1-.41,3.14-.61L192.63.59H0l96.74,144.83C137.23,110.73,186.02,86.34,238.97,75.28Z"/>
     <path fill="#ff7900" d="M592.85,123.1C502.03,44.04,409.2,12.81,354.51.59c-19.61-4.38-35.11,16.58-25.17,34.04l34.49,60.64c2.16,3.8-1.41,8.31-5.6,7.05-39.86-12.02-79.57-10.31-114.25-3.07-82.89,17.3-154.24,69.89-196.3,143.38C-19.9,360.7,4.16,466.53,4.16,466.53c13.59,79.72,90.43,146.43,171.17,146.43,66.69,0,120.95-54.26,120.95-120.95,0-55.45-45.11-100.57-100.56-100.57-45.45,0-82.61,36.17-84.2,81.23-1.36,38.3,28.13,71.24,66.34,74.06,33.18,2.44,50.48-20.24,53.57-50.42,1.05-10.22-2.03-20.55-9.17-27.93-5.1-5.26-12.69-9.64-23.83-9.64,0,0,2.88,3.05,5.04,8.73,12.41,32.63-34.59,54.32-50.39,23.18-2.28-4.49-3.57-9.57-3.57-14.95,0-25.48,20.73-46.21,46.21-46.21,34.47,0,62.51,28.05,62.51,62.52,0,45.71-37.19,77.34-82.9,77.34-59.76,0-99.16-43.06-99.16-102.82h0c-.27-34.28,26.19-116.29,212.05-160.05,223.56-52.64,303.83-138.18,303.83-138.18C606.25,156.72,606.67,135.13,592.85,123.1ZM486.51,79.16c21.56,0,39.04,17.48,39.04,39.04s-17.48,39.05-39.04,39.05-39.05-17.48-39.05-39.05S464.94,79.16,486.51,79.16Z"/>
