@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="214" viewBox="0 0 1280 214" role="img" aria-label="Private In-House Engineering Instrument — Not Open Source, Not For Sale or Rent">
-  <title>Private In-House Engineering Instrument — Personal Use Only</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Why We Don't Publish XOOL TOOL — $2,500+ AI Investment, 400+ Scans, 1,000+ Broken STLs">
+  <title>Why We Don't Publish XOOL TOOL — Private In-House Engineering Instrument</title>
   <defs>
     <style>
       .seal-pulse { animation: sealGlow 2.4s ease-in-out infinite; }
@@ -13,16 +13,20 @@
         0% { transform: translateX(-240px); opacity: 0; }
         15% { opacity: 0.92; }
         85% { opacity: 0.92; }
-        100% { transform: translateX(1280px); opacity: 0; }
+        100% { transform: translateX(1040px); opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
         .seal-pulse, .warn-rail { animation: none !important; }
       }
     </style>
     <linearGradient id="exBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#25180f"/>
+      <stop offset="0%" stop-color="#26180f"/>
       <stop offset="55%" stop-color="#141519"/>
       <stop offset="100%" stop-color="#0b0c0f"/>
+    </linearGradient>
+    <linearGradient id="exCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#191b21"/>
+      <stop offset="100%" stop-color="#121317"/>
     </linearGradient>
     <linearGradient id="exRail" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ff5500"/>
@@ -35,45 +39,91 @@
       <stop offset="100%" stop-color="#ff7900" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="exTopClip">
-      <rect x="24" y="12" width="1232" height="3.5" rx="1.75"/>
+      <rect x="22" y="13" width="956" height="4" rx="2"/>
     </clipPath>
   </defs>
 
-  <rect x="2" y="2" width="1276" height="210" rx="16" fill="url(#exBg)" stroke="#ff7900" stroke-opacity="0.72" stroke-width="1.8"/>
-  <rect x="24" y="12" width="1232" height="3.5" rx="1.75" fill="url(#exRail)"/>
+  <rect x="2" y="2" width="996" height="466" rx="18" fill="url(#exBg)" stroke="#ff7900" stroke-opacity="0.78" stroke-width="2"/>
+  <rect x="22" y="13" width="956" height="4" rx="2" fill="url(#exRail)"/>
   <g clip-path="url(#exTopClip)">
-    <rect class="warn-rail" x="0" y="12" width="240" height="3.5" fill="url(#exGlint)"/>
+    <rect class="warn-rail" x="0" y="13" width="240" height="4" fill="url(#exGlint)"/>
   </g>
 
-  <!-- Left Lock Emblem -->
-  <g transform="translate(46, 52)">
-    <rect x="0" y="0" width="76" height="110" rx="14" fill="#ff7900" fill-opacity="0.14" stroke="#ff7900" stroke-width="1.5"/>
-    <rect x="21" y="50" width="34" height="28" rx="6" fill="#ff7900" fill-opacity="0.24" stroke="#ff9a2e" stroke-width="2"/>
-    <path d="M27,50 L27,39 A11,11 0 0,1 49,39 L49,50" fill="none" stroke="#ff7900" stroke-width="2.4" stroke-linecap="round"/>
-    <circle class="seal-pulse" cx="38" cy="64" r="4" fill="#fff4e6"/>
+  <!-- Lock Icon + Top Title -->
+  <g transform="translate(36, 38)">
+    <rect x="0" y="0" width="66" height="72" rx="14" fill="#ff7900" fill-opacity="0.16" stroke="#ff7900" stroke-width="1.6"/>
+    <rect x="17" y="34" width="32" height="24" rx="5" fill="#ff7900" fill-opacity="0.28" stroke="#ff9a2e" stroke-width="2"/>
+    <path d="M23,34 L23,24 A10,10 0 0,1 43,24 L43,34" fill="none" stroke="#ff7900" stroke-width="2.5" stroke-linecap="round"/>
+    <circle class="seal-pulse" cx="33" cy="46" r="4" fill="#fff4e6"/>
   </g>
 
-  <!-- Center Statement -->
-  <text x="148" y="56" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#ff7900">ATTENTION  ·  CLOSED-SOURCE &amp; EXCLUSIVE IN-HOUSE TOOLING</text>
-  <text x="148" y="88" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21.5" font-weight="700" fill="#f8f6f0">Not Open Source. Not For Sale. Not For Rent. <tspan fill="#ff7900">Personal Use Only.</tspan></text>
-  <text x="148" y="116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.8" fill="#d4d4d8">Backed by $1,000+ USD in dedicated AI R&amp;D compute and continuous independent engineering —</text>
-  <text x="148" y="137" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.8" fill="#9ca3af">built strictly for internal workflows rather than free public distribution or commercial licensing.</text>
-
-  <!-- Clean Dedicated Pill Row -->
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700">
-    <rect x="148" y="156" width="174" height="26" rx="6" fill="#ff7900" fill-opacity="0.14" stroke="#ff7900" stroke-width="1"/>
-    <text x="235" y="173" text-anchor="middle" fill="#ffb366">$1,000+ AI R&amp;D INVESTED</text>
-
-    <rect x="334" y="156" width="182" height="26" rx="6" fill="#ff7900" fill-opacity="0.14" stroke="#ff7900" stroke-width="1"/>
-    <text x="425" y="173" text-anchor="middle" fill="#ffb366">NOT FOR SALE OR RENT</text>
-
-    <rect x="528" y="156" width="178" height="26" rx="6" fill="#ff7900" fill-opacity="0.14" stroke="#ff7900" stroke-width="1"/>
-    <text x="617" y="173" text-anchor="middle" fill="#ffb366">PERSONAL IN-HOUSE USE</text>
-  </g>
-
-  <g transform="translate(1156, 52) scale(0.088)">
+  <text x="122" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#ff851b">PRIVATE IN-HOUSE INSTRUMENT  ·  CLOSED-SOURCE STATEMENT</text>
+  <text x="122" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#f8f6f0">Not For Sale. Not For Rent. <tspan fill="#ff7900">Personal Use Only.</tspan></text>
+  <g transform="translate(894, 34) scale(0.1)">
     <path fill="#f8f6f0" d="M293.84,330.31q-33.31,7.84-61.62,17.96l22.34,33.43c36,19.29,61.52,55.68,65.61,98.25l88.85,133.01h192.63l-207.74-311.02C364.16,311.96,330.9,321.59,293.84,330.31Z"/>
     <path fill="#f8f6f0" d="M238.97,75.28c1.05-.22,2.1-.41,3.14-.61L192.63.59H0l96.74,144.83C137.23,110.73,186.02,86.34,238.97,75.28Z"/>
     <path fill="#ff7900" d="M592.85,123.1C502.03,44.04,409.2,12.81,354.51.59c-19.61-4.38-35.11,16.58-25.17,34.04l34.49,60.64c2.16,3.8-1.41,8.31-5.6,7.05-39.86-12.02-79.57-10.31-114.25-3.07-82.89,17.3-154.24,69.89-196.3,143.38C-19.9,360.7,4.16,466.53,4.16,466.53c13.59,79.72,90.43,146.43,171.17,146.43,66.69,0,120.95-54.26,120.95-120.95,0-55.45-45.11-100.57-100.56-100.57-45.45,0-82.61,36.17-84.2,81.23-1.36,38.3,28.13,71.24,66.34,74.06,33.18,2.44,50.48-20.24,53.57-50.42,1.05-10.22-2.03-20.55-9.17-27.93-5.1-5.26-12.69-9.64-23.83-9.64,0,0,2.88,3.05,5.04,8.73,12.41,32.63-34.59,54.32-50.39,23.18-2.28-4.49-3.57-9.57-3.57-14.95,0-25.48,20.73-46.21,46.21-46.21,34.47,0,62.51,28.05,62.51,62.52,0,45.71-37.19,77.34-82.9,77.34-59.76,0-99.16-43.06-99.16-102.82h0c-.27-34.28,26.19-116.29,212.05-160.05,223.56-52.64,303.83-138.18,303.83-138.18C606.25,156.72,606.67,135.13,592.85,123.1ZM486.51,79.16c21.56,0,39.04,17.48,39.04,39.04s-17.48,39.05-39.04,39.05-39.05-17.48-39.05-39.05S464.94,79.16,486.51,79.16Z"/>
+  </g>
+
+  <!-- 3 Big High-Impact R&D Metric Cards -->
+  <g>
+    <!-- Metric 1: $2,500+ -->
+    <rect x="36" y="132" width="296" height="122" rx="14" fill="url(#exCard)" stroke="#ff7900" stroke-opacity="0.65" stroke-width="1.6"/>
+    <rect x="54" y="132" width="70" height="4" rx="2" fill="#ff7900"/>
+    <text x="56" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#ff7900">$2,500+</text>
+    <text x="56" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f8f6f0">Direct AI R&amp;D Investment</text>
+    <text x="56" y="236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#b4b4be">Active development still ongoing</text>
+
+    <!-- Metric 2: 400+ Scans -->
+    <rect x="352" y="132" width="296" height="122" rx="14" fill="url(#exCard)" stroke="#323540" stroke-width="1.5"/>
+    <rect x="370" y="132" width="70" height="4" rx="2" fill="#ff9a2e"/>
+    <text x="372" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#f8f6f0">400<tspan fill="#ff7900">+</tspan></text>
+    <text x="372" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f8f6f0">Real-World 3D Scans</text>
+    <text x="372" y="236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#b4b4be">Continuously tested &amp; optimized</text>
+
+    <!-- Metric 3: 1,000+ Broken STLs -->
+    <rect x="668" y="132" width="296" height="122" rx="14" fill="url(#exCard)" stroke="#323540" stroke-width="1.5"/>
+    <rect x="686" y="132" width="70" height="4" rx="2" fill="#22c55e"/>
+    <text x="688" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#f8f6f0">1,000<tspan fill="#4ade80">+</tspan></text>
+    <text x="688" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f8f6f0">Corrupted / Broken STLs</text>
+    <text x="688" y="236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#b4b4be">Hardened against real edge cases</text>
+  </g>
+
+  <!-- Multi-Model AI Engineering Roster -->
+  <line x1="36" y1="278" x2="964" y2="278" stroke="#323540" stroke-width="1.2"/>
+  <text x="36" y="306" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="0.9" fill="#ff851b">MULTI-MODEL AI PIPELINE ENGINEERING  ·  ACTIVELY DEVELOPED WITH SUB-MODELS FROM</text>
+  <text x="36" y="330" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#b4b4be">Various frontier and specialized sub-models across these leading AI families have been — and continue to be — utilized:</text>
+
+  <g>
+    <rect x="36" y="344" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="54" cy="363" r="4" fill="#ff7900"/>
+    <text x="68" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">ChatGPT</text>
+    <rect x="224" y="344" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="242" cy="363" r="4" fill="#ff7900"/>
+    <text x="256" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">Claude</text>
+    <rect x="412" y="344" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="430" cy="363" r="4" fill="#ff7900"/>
+    <text x="444" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">Gemini</text>
+    <rect x="600" y="344" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="618" cy="363" r="4" fill="#ff7900"/>
+    <text x="632" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">DeepSeek</text>
+    <rect x="788" y="344" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="806" cy="363" r="4" fill="#ff7900"/>
+    <text x="820" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">Grok</text>
+    <rect x="36" y="392" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="54" cy="411" r="4" fill="#ff7900"/>
+    <text x="68" y="416" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">Qwen</text>
+    <rect x="224" y="392" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="242" cy="411" r="4" fill="#ff7900"/>
+    <text x="256" y="416" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">Llama</text>
+    <rect x="412" y="392" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="430" cy="411" r="4" fill="#ff7900"/>
+    <text x="444" y="416" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">Kimi</text>
+    <rect x="600" y="392" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="618" cy="411" r="4" fill="#ff7900"/>
+    <text x="632" y="416" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">GLM</text>
+    <rect x="788" y="392" width="176" height="38" rx="9" fill="#191b21" stroke="#ff7900" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="806" cy="411" r="4" fill="#ff7900"/>
+    <text x="820" y="416" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f8f6f0">MiniMax</text>
   </g>
 </svg>

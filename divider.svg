@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="28" viewBox="0 0 1280 28" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="28" viewBox="0 0 1000 28" role="presentation">
   <defs>
     <style>
-      .orb-run { animation: orbTravel 6s ease-in-out infinite; }
+      .orb-run { animation: orbTravel 5.5s ease-in-out infinite; }
       .center-gem { animation: gemPulse 2.4s ease-in-out infinite; }
       @keyframes orbTravel {
-        0% { transform: translateX(-140px); opacity: 0; }
+        0% { transform: translateX(-120px); opacity: 0; }
         15% { opacity: 0.9; }
         85% { opacity: 0.9; }
-        100% { transform: translateX(1320px); opacity: 0; }
+        100% { transform: translateX(1040px); opacity: 0; }
       }
       @keyframes gemPulse {
         0%, 100% { opacity: 0.55; }
@@ -31,8 +31,8 @@
       <stop offset="100%" stop-color="#ff7900" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <line x1="20" y1="14" x2="1260" y2="14" stroke="url(#divLine)" stroke-width="1.5"/>
-  <rect class="orb-run" x="0" y="6" width="120" height="16" fill="url(#orbGlow)"/>
-  <polygon class="center-gem" points="640,5 649,14 640,23 631,14" fill="#ff7900"/>
-  <polygon points="640,9 645,14 640,19 635,14" fill="#fff4e6"/>
+  <line x1="16" y1="14" x2="984" y2="14" stroke="url(#divLine)" stroke-width="1.6"/>
+  <rect class="orb-run" x="0" y="6" width="110" height="16" fill="url(#orbGlow)"/>
+  <polygon class="center-gem" points="500,5 509,14 500,23 491,14" fill="#ff7900"/>
+  <polygon points="500,9 505,14 500,19 495,14" fill="#fff4e6"/>
 </svg>

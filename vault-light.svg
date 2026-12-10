@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260" role="img" aria-label="Local-First Data Sovereignty and Industrial Domains">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-label="Local-First Data Sovereignty and Target Industrial Domains">
   <title>Local-First Data Sovereignty — Built for Critical Industrial Environments</title>
   <defs>
     <style>
-      .vault-ring { animation: vaultPulse 3.2s ease-in-out infinite; }
+      .vault-ring { animation: vaultPulse 3s ease-in-out infinite; }
       @keyframes vaultPulse {
         0%, 100% { opacity: 0.35; }
-        50% { opacity: 0.95; }
+        50% { opacity: 1; }
       }
       @media (prefers-reduced-motion: reduce) {
         .vault-ring { animation: none !important; }
@@ -15,52 +15,45 @@
     <linearGradient id="vBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
       <stop offset="60%" stop-color="#faf6f0"/>
-      <stop offset="100%" stop-color="#f7eadb"/>
+      <stop offset="100%" stop-color="#f6e7d6"/>
     </linearGradient>
   </defs>
 
-  <rect x="2" y="2" width="1276" height="256" rx="18" fill="url(#vBg)" stroke="#e06500" stroke-opacity="0.55" stroke-width="1.8" stroke-dasharray="10 6"/>
-  <g stroke="#e06500" stroke-width="1.8" fill="none" opacity="0.82">
-    <path d="M22 36 L22 22 L36 22"/>
-    <path d="M1258 36 L1258 22 L1244 22"/>
-    <path d="M22 224 L22 238 L36 238"/>
-    <path d="M1258 224 L1258 238 L1244 238"/>
+  <rect x="2" y="2" width="996" height="346" rx="18" fill="url(#vBg)" stroke="#e06500" stroke-opacity="0.58" stroke-width="1.8" stroke-dasharray="10 6"/>
+  <g stroke="#d95b00" stroke-width="2" fill="none" opacity="0.82">
+    <path d="M20 34 L20 20 L34 20"/>
+    <path d="M980 34 L980 20 L966 20"/>
+    <path d="M20 316 L20 330 L34 330"/>
+    <path d="M980 316 L980 330 L966 330"/>
   </g>
 
-  <!-- Left Sovereignty Vault Statement -->
+  <rect x="42" y="34" width="248" height="32" rx="16" fill="#16a34a" fill-opacity="0.15" stroke="#16a34a" stroke-width="1.2"/>
+  <circle class="vault-ring" cx="62" cy="50" r="4.5" fill="#16a34a"/>
+  <text x="78" y="55" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5" font-weight="700" letter-spacing="0.7" fill="#15803d">LOCAL-FIRST SOVEREIGNTY</text>
+
+  <text x="42" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#1f1d1b">Your Geometry Stays Under Your Control.</text>
+  <text x="42" y="136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#38322c">Engineered for IP-sensitive workflows where proprietary 3D scans, tooling designs, and CAD models</text>
+  <text x="42" y="159" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#5c5046">remain strictly on local workstation hardware — without mandatory cloud exposure.</text>
+
+  <text x="42" y="194" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#a84400">TARGET INDUSTRIAL DOMAINS</text>
   <g>
-    <rect x="48" y="42" width="196" height="26" rx="13" fill="#16a34a" fill-opacity="0.14" stroke="#16a34a" stroke-width="1.1"/>
-    <circle class="vault-ring" cx="65" cy="55" r="4" fill="#16a34a"/>
-    <text x="78" y="59" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#15803d">LOCAL-FIRST SOVEREIGNTY</text>
-
-    <text x="48" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#212222">Your Geometry Stays Under Your Control.</text>
-    <text x="48" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.8" fill="#3f3832">Engineered for IP-sensitive teams where proprietary 3D scans,</text>
-    <text x="48" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.8" fill="#3f3832">tooling designs, and CAD models must remain strictly protected</text>
-    <text x="48" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.8" fill="#6b5e53">on local workstation hardware — without mandatory cloud exposure.</text>
-
-    <text x="48" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.8" font-weight="700" fill="#e06500">PROPRIETARY ARCHITECTURE  ·  BUILT FOR MISSION-CRITICAL HARDWARE TEAMS</text>
-  </g>
-
-  <!-- Right Industry Grid -->
-  <text x="520" y="78" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#b84d00">TARGET INDUSTRIAL DOMAINS</text>
-  <g>
-    <rect x="520" y="104" width="228" height="38" rx="8" fill="#ffffff" stroke="#e4d5c5" stroke-width="1.3"/>
-    <circle cx="536" cy="123" r="3.5" fill="#ff7900"/>
-    <text x="550" y="127" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.4" font-weight="700" fill="#3f3832">AUTOMOTIVE &amp; MOBILITY</text>
-    <rect x="764" y="104" width="228" height="38" rx="8" fill="#ffffff" stroke="#e4d5c5" stroke-width="1.3"/>
-    <circle cx="780" cy="123" r="3.5" fill="#ff7900"/>
-    <text x="794" y="127" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.4" font-weight="700" fill="#3f3832">AEROSPACE &amp; DEFENSE</text>
-    <rect x="1008" y="104" width="228" height="38" rx="8" fill="#ffffff" stroke="#e4d5c5" stroke-width="1.3"/>
-    <circle cx="1024" cy="123" r="3.5" fill="#ff7900"/>
-    <text x="1038" y="127" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.4" font-weight="700" fill="#3f3832">TOOLING &amp; MOLD MAKING</text>
-    <rect x="520" y="156" width="228" height="38" rx="8" fill="#ffffff" stroke="#e4d5c5" stroke-width="1.3"/>
-    <circle cx="536" cy="175" r="3.5" fill="#ff7900"/>
-    <text x="550" y="179" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.4" font-weight="700" fill="#3f3832">LEGACY PART RECOVERY</text>
-    <rect x="764" y="156" width="228" height="38" rx="8" fill="#ffffff" stroke="#e4d5c5" stroke-width="1.3"/>
-    <circle cx="780" cy="175" r="3.5" fill="#ff7900"/>
-    <text x="794" y="179" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.4" font-weight="700" fill="#3f3832">ROBOTICS &amp; HARDWARE R&amp;D</text>
-    <rect x="1008" y="156" width="228" height="38" rx="8" fill="#ffffff" stroke="#e4d5c5" stroke-width="1.3"/>
-    <circle cx="1024" cy="175" r="3.5" fill="#ff7900"/>
-    <text x="1038" y="179" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.4" font-weight="700" fill="#3f3832">ADDITIVE &amp; CNC PRODUCTION</text>
+    <rect x="42" y="210" width="296" height="44" rx="9" fill="#ffffff" stroke="#dfd0bf" stroke-width="1.4"/>
+    <circle cx="62" cy="232" r="4.5" fill="#ff7900"/>
+    <text x="78" y="237" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#38322c">AUTOMOTIVE &amp; MOBILITY</text>
+    <rect x="352" y="210" width="296" height="44" rx="9" fill="#ffffff" stroke="#dfd0bf" stroke-width="1.4"/>
+    <circle cx="372" cy="232" r="4.5" fill="#ff7900"/>
+    <text x="388" y="237" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#38322c">AEROSPACE &amp; DEFENSE</text>
+    <rect x="662" y="210" width="296" height="44" rx="9" fill="#ffffff" stroke="#dfd0bf" stroke-width="1.4"/>
+    <circle cx="682" cy="232" r="4.5" fill="#ff7900"/>
+    <text x="698" y="237" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#38322c">TOOLING &amp; MOLD MAKING</text>
+    <rect x="42" y="266" width="296" height="44" rx="9" fill="#ffffff" stroke="#dfd0bf" stroke-width="1.4"/>
+    <circle cx="62" cy="288" r="4.5" fill="#ff7900"/>
+    <text x="78" y="293" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#38322c">LEGACY PART RECOVERY</text>
+    <rect x="352" y="266" width="296" height="44" rx="9" fill="#ffffff" stroke="#dfd0bf" stroke-width="1.4"/>
+    <circle cx="372" cy="288" r="4.5" fill="#ff7900"/>
+    <text x="388" y="293" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#38322c">ROBOTICS &amp; HARDWARE R&amp;D</text>
+    <rect x="662" y="266" width="296" height="44" rx="9" fill="#ffffff" stroke="#dfd0bf" stroke-width="1.4"/>
+    <circle cx="682" cy="288" r="4.5" fill="#ff7900"/>
+    <text x="698" y="293" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#38322c">ADDITIVE &amp; CNC PRODUCTION</text>
   </g>
 </svg>
