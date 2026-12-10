@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-label="One Core, Adaptive Workflows — Guided Desk, Engineering Studio, and Automated Pipeline">
+  <title>Like the Chameleon in Its Emblem, XOOL TOOL Adapts to the Operator</title>
+  <defs>
+    <linearGradient id="xBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#faf6f0"/>
+      <stop offset="100%" stop-color="#f7eadb"/>
+    </linearGradient>
+    <linearGradient id="xCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fdf9f3"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1276" height="326" rx="18" fill="url(#xBg)" stroke="#e06500" stroke-opacity="0.48" stroke-width="1.8"/>
+
+  <rect x="38" y="24" width="10" height="10" rx="2" fill="#ff7900"/>
+  <text x="58" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#e06500">ADAPTIVE WORKFLOWS  ·  LIKE THE CHAMELEON IN ITS MARK, ONE CORE FITS EVERY ROLE</text>
+
+  <!-- Panel 1 -->
+  <g>
+    <rect x="38" y="62" width="384" height="236" rx="14" fill="url(#xCard)" stroke="#e4d5c5" stroke-width="1.4"/>
+    <rect x="56" y="62" width="84" height="3.5" rx="1.75" fill="#ff7900"/>
+    <text x="58" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.8" font-weight="700" letter-spacing="1" fill="#b84d00">MODE 01 · GUIDED INTAKE</text>
+    <text x="58" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#212222">Autonomous Control Desk</text>
+    <text x="58" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#3f3832">Drop a physical scan, existing solid, or concept</text>
+    <text x="58" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#3f3832">and answer plain-language goals while AI drives</text>
+    <text x="58" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#6b5e53">reconstruction, inspection, and reporting end-to-end.</text>
+    <rect x="58" y="244" width="186" height="28" rx="6" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1"/>
+    <text x="151" y="262" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700" fill="#b84d00">RAPID TURNAROUND</text>
+  </g>
+  <g transform="translate(366, 76) scale(0.056)">
+    <path fill="#212222" d="M293.84,330.31q-33.31,7.84-61.62,17.96l22.34,33.43c36,19.29,61.52,55.68,65.61,98.25l88.85,133.01h192.63l-207.74-311.02C364.16,311.96,330.9,321.59,293.84,330.31Z"/>
+    <path fill="#212222" d="M238.97,75.28c1.05-.22,2.1-.41,3.14-.61L192.63.59H0l96.74,144.83C137.23,110.73,186.02,86.34,238.97,75.28Z"/>
+    <path fill="#ff7900" d="M592.85,123.1C502.03,44.04,409.2,12.81,354.51.59c-19.61-4.38-35.11,16.58-25.17,34.04l34.49,60.64c2.16,3.8-1.41,8.31-5.6,7.05-39.86-12.02-79.57-10.31-114.25-3.07-82.89,17.3-154.24,69.89-196.3,143.38C-19.9,360.7,4.16,466.53,4.16,466.53c13.59,79.72,90.43,146.43,171.17,146.43,66.69,0,120.95-54.26,120.95-120.95,0-55.45-45.11-100.57-100.56-100.57-45.45,0-82.61,36.17-84.2,81.23-1.36,38.3,28.13,71.24,66.34,74.06,33.18,2.44,50.48-20.24,53.57-50.42,1.05-10.22-2.03-20.55-9.17-27.93-5.1-5.26-12.69-9.64-23.83-9.64,0,0,2.88,3.05,5.04,8.73,12.41,32.63-34.59,54.32-50.39,23.18-2.28-4.49-3.57-9.57-3.57-14.95,0-25.48,20.73-46.21,46.21-46.21,34.47,0,62.51,28.05,62.51,62.52,0,45.71-37.19,77.34-82.9,77.34-59.76,0-99.16-43.06-99.16-102.82h0c-.27-34.28,26.19-116.29,212.05-160.05,223.56-52.64,303.83-138.18,303.83-138.18C606.25,156.72,606.67,135.13,592.85,123.1ZM486.51,79.16c21.56,0,39.04,17.48,39.04,39.04s-17.48,39.05-39.04,39.05-39.05-17.48-39.05-39.05S464.94,79.16,486.51,79.16Z"/>
+  </g>
+
+  <!-- Panel 2 -->
+  <g>
+    <rect x="448" y="62" width="384" height="236" rx="14" fill="url(#xCard)" stroke="#ff7900" stroke-opacity="0.65" stroke-width="1.6"/>
+    <rect x="466" y="62" width="84" height="3.5" rx="1.75" fill="#ff9a2e"/>
+    <text x="468" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.8" font-weight="700" letter-spacing="1" fill="#e06500">MODE 02 · INTERACTIVE COCKPIT</text>
+    <text x="468" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#212222">Professional Multi-Tool Studio</text>
+    <text x="468" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#3f3832">Full hands-on 3D control across dedicated scan,</text>
+    <text x="468" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#3f3832">parametric CAD, STEP editing, deviation, and</text>
+    <text x="468" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#6b5e53">manufacturing workspaces alongside live AI assistance.</text>
+    <rect x="468" y="244" width="198" height="28" rx="6" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1"/>
+    <text x="567" y="262" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700" fill="#b84d00">DEEP ENGINEERING CONTROL</text>
+  </g>
+  <g transform="translate(776, 76) scale(0.056)">
+    <path fill="#212222" d="M293.84,330.31q-33.31,7.84-61.62,17.96l22.34,33.43c36,19.29,61.52,55.68,65.61,98.25l88.85,133.01h192.63l-207.74-311.02C364.16,311.96,330.9,321.59,293.84,330.31Z"/>
+    <path fill="#212222" d="M238.97,75.28c1.05-.22,2.1-.41,3.14-.61L192.63.59H0l96.74,144.83C137.23,110.73,186.02,86.34,238.97,75.28Z"/>
+    <path fill="#ff9a2e" d="M592.85,123.1C502.03,44.04,409.2,12.81,354.51.59c-19.61-4.38-35.11,16.58-25.17,34.04l34.49,60.64c2.16,3.8-1.41,8.31-5.6,7.05-39.86-12.02-79.57-10.31-114.25-3.07-82.89,17.3-154.24,69.89-196.3,143.38C-19.9,360.7,4.16,466.53,4.16,466.53c13.59,79.72,90.43,146.43,171.17,146.43,66.69,0,120.95-54.26,120.95-120.95,0-55.45-45.11-100.57-100.56-100.57-45.45,0-82.61,36.17-84.2,81.23-1.36,38.3,28.13,71.24,66.34,74.06,33.18,2.44,50.48-20.24,53.57-50.42,1.05-10.22-2.03-20.55-9.17-27.93-5.1-5.26-12.69-9.64-23.83-9.64,0,0,2.88,3.05,5.04,8.73,12.41,32.63-34.59,54.32-50.39,23.18-2.28-4.49-3.57-9.57-3.57-14.95,0-25.48,20.73-46.21,46.21-46.21,34.47,0,62.51,28.05,62.51,62.52,0,45.71-37.19,77.34-82.9,77.34-59.76,0-99.16-43.06-99.16-102.82h0c-.27-34.28,26.19-116.29,212.05-160.05,223.56-52.64,303.83-138.18,303.83-138.18C606.25,156.72,606.67,135.13,592.85,123.1ZM486.51,79.16c21.56,0,39.04,17.48,39.04,39.04s-17.48,39.05-39.04,39.05-39.05-17.48-39.05-39.05S464.94,79.16,486.51,79.16Z"/>
+  </g>
+
+  <!-- Panel 3 -->
+  <g>
+    <rect x="858" y="62" width="384" height="236" rx="14" fill="url(#xCard)" stroke="#e4d5c5" stroke-width="1.4"/>
+    <rect x="876" y="62" width="84" height="3.5" rx="1.75" fill="#16a34a"/>
+    <text x="878" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.8" font-weight="700" letter-spacing="1" fill="#15803d">MODE 03 · SCALABLE PIPELINE</text>
+    <text x="878" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#212222">Automated Industrial Workflows</text>
+    <text x="878" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#3f3832">Architected to scale into unattended multi-part</text>
+    <text x="878" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#3f3832">quality pipelines, repeatable shop-floor verification,</text>
+    <text x="878" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#6b5e53">and direct handoffs to downstream production tools.</text>
+    <rect x="878" y="244" width="196" height="28" rx="6" fill="#16a34a" fill-opacity="0.13" stroke="#16a34a" stroke-width="1"/>
+    <text x="976" y="262" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700" fill="#15803d">PRODUCTION PIPELINE READY</text>
+  </g>
+  <g transform="translate(1186, 76) scale(0.056)">
+    <path fill="#212222" d="M293.84,330.31q-33.31,7.84-61.62,17.96l22.34,33.43c36,19.29,61.52,55.68,65.61,98.25l88.85,133.01h192.63l-207.74-311.02C364.16,311.96,330.9,321.59,293.84,330.31Z"/>
+    <path fill="#212222" d="M238.97,75.28c1.05-.22,2.1-.41,3.14-.61L192.63.59H0l96.74,144.83C137.23,110.73,186.02,86.34,238.97,75.28Z"/>
+    <path fill="#16a34a" d="M592.85,123.1C502.03,44.04,409.2,12.81,354.51.59c-19.61-4.38-35.11,16.58-25.17,34.04l34.49,60.64c2.16,3.8-1.41,8.31-5.6,7.05-39.86-12.02-79.57-10.31-114.25-3.07-82.89,17.3-154.24,69.89-196.3,143.38C-19.9,360.7,4.16,466.53,4.16,466.53c13.59,79.72,90.43,146.43,171.17,146.43,66.69,0,120.95-54.26,120.95-120.95,0-55.45-45.11-100.57-100.56-100.57-45.45,0-82.61,36.17-84.2,81.23-1.36,38.3,28.13,71.24,66.34,74.06,33.18,2.44,50.48-20.24,53.57-50.42,1.05-10.22-2.03-20.55-9.17-27.93-5.1-5.26-12.69-9.64-23.83-9.64,0,0,2.88,3.05,5.04,8.73,12.41,32.63-34.59,54.32-50.39,23.18-2.28-4.49-3.57-9.57-3.57-14.95,0-25.48,20.73-46.21,46.21-46.21,34.47,0,62.51,28.05,62.51,62.52,0,45.71-37.19,77.34-82.9,77.34-59.76,0-99.16-43.06-99.16-102.82h0c-.27-34.28,26.19-116.29,212.05-160.05,223.56-52.64,303.83-138.18,303.83-138.18C606.25,156.72,606.67,135.13,592.85,123.1ZM486.51,79.16c21.56,0,39.04,17.48,39.04,39.04s-17.48,39.05-39.04,39.05-39.05-17.48-39.05-39.05S464.94,79.16,486.51,79.16Z"/>
+  </g>
+</svg>

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="XOOL TOOL Modular Multi-Engine Architecture">
+  <title>XOOL TOOL — Dedicated Specialized Engines Orchestrated by AI</title>
+  <defs>
+    <style>
+      .bus-glint { animation: busSlide 4.6s ease-in-out infinite; }
+      .bus-tap { animation: tapFlow 2.5s linear infinite; }
+      .scan-bar { animation: scanUpDown 2.4s ease-in-out infinite; }
+      .pulse-ring { animation: ringGlow 2.2s ease-in-out infinite; }
+      @keyframes busSlide {
+        0% { transform: translateX(-260px); opacity: 0; }
+        15% { opacity: 0.95; }
+        85% { opacity: 0.95; }
+        100% { transform: translateX(1260px); opacity: 0; }
+      }
+      @keyframes tapFlow { to { stroke-dashoffset: -24; } }
+      @keyframes scanUpDown {
+        0%, 100% { transform: translateY(-8px); opacity: 0.45; }
+        50% { transform: translateY(8px); opacity: 1; }
+      }
+      @keyframes ringGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bus-glint, .bus-tap, .scan-bar, .pulse-ring { animation: none !important; }
+      }
+    </style>
+    <linearGradient id="eBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#faf6f0"/>
+      <stop offset="100%" stop-color="#f7eadb"/>
+    </linearGradient>
+    <linearGradient id="eCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fdf9f3"/>
+    </linearGradient>
+    <linearGradient id="eSpine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff5ea"/>
+      <stop offset="50%" stop-color="#fdf8f2"/>
+      <stop offset="100%" stop-color="#fff5ea"/>
+    </linearGradient>
+    <linearGradient id="eGlint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7900" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff9a2e" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff7900" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="spineClip">
+      <rect x="40" y="252" width="1200" height="56" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="1276" height="556" rx="18" fill="url(#eBg)" stroke="#e06500" stroke-opacity="0.5" stroke-width="1.8"/>
+
+  <!-- Header -->
+  <rect x="40" y="24" width="10" height="10" rx="2" fill="#ff7900"/>
+  <text x="60" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#e06500">MODULAR MULTI-ENGINE ARCHITECTURE  ·  DEDICATED ENGINES UNIFIED BY AI</text>
+  <text x="1240" y="33" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.8" font-weight="700" fill="#6b5e53">EXTENSIBLE PLATFORM ROADMAP</text>
+
+  <!-- Dedicated Scan Data Engine -->
+  <line class="bus-tap" x1="230" y1="244" x2="230" y2="252" stroke="#ff7900" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <g>
+    <rect x="40" y="66" width="380" height="178" rx="14" fill="url(#eCard)" stroke="#e4d5c5" stroke-width="1.4"/>
+    <rect x="58" y="66" width="76" height="3.5" rx="1.75" fill="#ff7900"/>
+    <text x="62" y="100" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#b84d00">ENGINE 01 · CAPTURE INTELLIGENCE</text>
+    <text x="62" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#212222">Dedicated Scan Data Engine</text>
+    <text x="62" y="190" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#3f3832">High-density 3D scan &amp; surface processing,</text>
+    <text x="62" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#6b5e53">alignment, cleanup, and spatial preparation.</text>
+    <g transform="translate(374,108)">
+      <rect x="-26" y="-22" width="52" height="44" rx="9" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1.2"/>
+      <circle cx="-12" cy="-8" r="2.2" fill="#ff9a2e"/><circle cx="0" cy="-12" r="2.2" fill="#ff7900"/><circle cx="12" cy="-6" r="2.2" fill="#ff9a2e"/>
+      <circle cx="-10" cy="8" r="2.2" fill="#ff7900"/><circle cx="2" cy="6" r="2.2" fill="#ffb366"/><circle cx="13" cy="10" r="2.2" fill="#ff7900"/>
+      <line class="scan-bar" x1="-18" y1="0" x2="18" y2="0" stroke="#fff4e6" stroke-width="1.8"/>
+    </g>
+  </g>
+  <!-- Parametric Solid Synthesis -->
+  <line class="bus-tap" x1="640" y1="244" x2="640" y2="252" stroke="#ff7900" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <g>
+    <rect x="450" y="66" width="380" height="178" rx="14" fill="url(#eCard)" stroke="#e4d5c5" stroke-width="1.4"/>
+    <rect x="468" y="66" width="76" height="3.5" rx="1.75" fill="#ff7900"/>
+    <text x="472" y="100" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#b84d00">ENGINE 02 · GEOMETRIC CREATION</text>
+    <text x="472" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#212222">Parametric Solid Synthesis</text>
+    <text x="472" y="190" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#3f3832">Reconstructs clean, design-intent CAD geometry</text>
+    <text x="472" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#6b5e53">from physical parts or raw engineering concepts.</text>
+    <g transform="translate(784,108)">
+      <rect x="-26" y="-22" width="52" height="44" rx="9" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1.2"/>
+      <polygon points="0,-14 16,-6 0,2 -16,-6" fill="#ff9a2e" fill-opacity="0.45" stroke="#ff9a2e" stroke-width="1.4"/>
+      <polygon points="-16,-6 0,2 0,15 -16,7" fill="#ff7900" fill-opacity="0.32" stroke="#ff7900" stroke-width="1.4"/>
+      <polygon points="16,-6 0,2 0,15 16,7" fill="#ff7900" fill-opacity="0.18" stroke="#ff7900" stroke-width="1.4"/>
+    </g>
+  </g>
+  <!-- Dedicated STEP Editing Engine -->
+  <line class="bus-tap" x1="1050" y1="244" x2="1050" y2="252" stroke="#ff7900" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <g>
+    <rect x="860" y="66" width="380" height="178" rx="14" fill="url(#eCard)" stroke="#e4d5c5" stroke-width="1.4"/>
+    <rect x="878" y="66" width="76" height="3.5" rx="1.75" fill="#ff7900"/>
+    <text x="882" y="100" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#b84d00">ENGINE 03 · DIRECT CAD MODIFICATION</text>
+    <text x="882" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#212222">Dedicated STEP Editing Engine</text>
+    <text x="882" y="190" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#3f3832">Opens, heals, and directly modifies STEP solids</text>
+    <text x="882" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#6b5e53">and structural features without rebuilding.</text>
+    <g transform="translate(1194,108)">
+      <rect x="-26" y="-22" width="52" height="44" rx="9" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1.2"/>
+      <path d="M-14,10 L-14,-4 Q-14,-12 -6,-12 L14,-12 L14,10 Z" fill="#ff7900" fill-opacity="0.25" stroke="#ff9a2e" stroke-width="1.6"/>
+      <path class="pulse-ring" d="M-14,-4 Q-14,-12 -6,-12" fill="none" stroke="#fff4e6" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="8" cy="-1" r="4.5" fill="none" stroke="#ffb366" stroke-width="1.4"/>
+    </g>
+  </g>
+  <!-- Dimensional Verification Engine -->
+  <line class="bus-tap" x1="230" y1="336" x2="230" y2="308" stroke="#16a34a" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <g>
+    <rect x="40" y="336" width="380" height="178" rx="14" fill="url(#eCard)" stroke="#e4d5c5" stroke-width="1.4"/>
+    <rect x="58" y="336" width="76" height="3.5" rx="1.75" fill="#16a34a"/>
+    <text x="62" y="370" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#15803d">ENGINE 04 · PRECISION ASSURANCE</text>
+    <text x="62" y="428" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#212222">Dimensional Verification Engine</text>
+    <text x="62" y="460" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#3f3832">Full-surface deviation comparison, thickness</text>
+    <text x="62" y="482" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#6b5e53">profiling, and rigorous tolerance validation.</text>
+    <g transform="translate(374,378)">
+      <rect x="-26" y="-22" width="52" height="44" rx="9" fill="#16a34a" fill-opacity="0.13" stroke="#16a34a" stroke-width="1.2"/>
+      <rect x="-16" y="6" width="8" height="6" rx="1.5" fill="#006bff"/>
+      <rect x="-6" y="2" width="8" height="10" rx="1.5" fill="#22c55e"/>
+      <rect x="4" y="-4" width="8" height="16" rx="1.5" fill="#ff7900"/>
+      <path d="M-12,-8 L-6,-2 L6,-13" fill="none" stroke="#15803d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <!-- Manufacturing Readiness Engine -->
+  <line class="bus-tap" x1="640" y1="336" x2="640" y2="308" stroke="#ff7900" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <g>
+    <rect x="450" y="336" width="380" height="178" rx="14" fill="url(#eCard)" stroke="#e4d5c5" stroke-width="1.4"/>
+    <rect x="468" y="336" width="76" height="3.5" rx="1.75" fill="#ff7900"/>
+    <text x="472" y="370" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#b84d00">ENGINE 05 · PRODUCTION AWARENESS</text>
+    <text x="472" y="428" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#212222">Manufacturing Readiness Engine</text>
+    <text x="472" y="460" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#3f3832">Evaluates real-world producibility across molding,</text>
+    <text x="472" y="482" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#6b5e53">machining, sheet-metal, and additive workflows.</text>
+    <g transform="translate(784,378)">
+      <rect x="-26" y="-22" width="52" height="44" rx="9" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1.2"/>
+      <g>
+        <circle cx="0" cy="0" r="12" fill="none" stroke="#ff9a2e" stroke-width="1.5" stroke-dasharray="5 3"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="0" cy="0" r="4" fill="#ff7900"/>
+    </g>
+  </g>
+  <!-- Autonomous Pipeline Engine -->
+  <line class="bus-tap" x1="1050" y1="336" x2="1050" y2="308" stroke="#ff7900" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <g>
+    <rect x="860" y="336" width="380" height="178" rx="14" fill="url(#eCard)" stroke="#e4d5c5" stroke-width="1.4"/>
+    <rect x="878" y="336" width="76" height="3.5" rx="1.75" fill="#ff7900"/>
+    <text x="882" y="370" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#b84d00">ENGINE 06 · EXPANDING ECOSYSTEM</text>
+    <text x="882" y="428" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#212222">Autonomous Pipeline Engine</text>
+    <text x="882" y="460" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#3f3832">Connects specialized engineering tools into</text>
+    <text x="882" y="482" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#6b5e53">repeatable, AI-orchestrated industrial workflows.</text>
+    <g transform="translate(1194,378)">
+      <rect x="-26" y="-22" width="52" height="44" rx="9" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1.2"/>
+      <line x1="-14" y1="-7" x2="14" y2="-7" stroke="#ff9a2e" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-14" y1="0" x2="8" y2="0" stroke="#ff7900" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-14" y1="7" x2="14" y2="7" stroke="#16a34a" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Central AI Orchestration Spine -->
+  <rect x="40" y="252" width="1200" height="56" rx="14" fill="url(#eSpine)" stroke="#ff7900" stroke-opacity="0.8" stroke-width="1.6"/>
+  <g clip-path="url(#spineClip)">
+    <rect class="bus-glint" x="0" y="252" width="260" height="56" fill="url(#eGlint)"/>
+  </g>
+  <g transform="translate(80, 260) scale(0.066)">
+    <path fill="#212222" d="M293.84,330.31q-33.31,7.84-61.62,17.96l22.34,33.43c36,19.29,61.52,55.68,65.61,98.25l88.85,133.01h192.63l-207.74-311.02C364.16,311.96,330.9,321.59,293.84,330.31Z"/>
+    <path fill="#212222" d="M238.97,75.28c1.05-.22,2.1-.41,3.14-.61L192.63.59H0l96.74,144.83C137.23,110.73,186.02,86.34,238.97,75.28Z"/>
+    <path fill="#ff7900" d="M592.85,123.1C502.03,44.04,409.2,12.81,354.51.59c-19.61-4.38-35.11,16.58-25.17,34.04l34.49,60.64c2.16,3.8-1.41,8.31-5.6,7.05-39.86-12.02-79.57-10.31-114.25-3.07-82.89,17.3-154.24,69.89-196.3,143.38C-19.9,360.7,4.16,466.53,4.16,466.53c13.59,79.72,90.43,146.43,171.17,146.43,66.69,0,120.95-54.26,120.95-120.95,0-55.45-45.11-100.57-100.56-100.57-45.45,0-82.61,36.17-84.2,81.23-1.36,38.3,28.13,71.24,66.34,74.06,33.18,2.44,50.48-20.24,53.57-50.42,1.05-10.22-2.03-20.55-9.17-27.93-5.1-5.26-12.69-9.64-23.83-9.64,0,0,2.88,3.05,5.04,8.73,12.41,32.63-34.59,54.32-50.39,23.18-2.28-4.49-3.57-9.57-3.57-14.95,0-25.48,20.73-46.21,46.21-46.21,34.47,0,62.51,28.05,62.51,62.52,0,45.71-37.19,77.34-82.9,77.34-59.76,0-99.16-43.06-99.16-102.82h0c-.27-34.28,26.19-116.29,212.05-160.05,223.56-52.64,303.83-138.18,303.83-138.18C606.25,156.72,606.67,135.13,592.85,123.1ZM486.51,79.16c21.56,0,39.04,17.48,39.04,39.04s-17.48,39.05-39.04,39.05-39.05-17.48-39.05-39.05S464.94,79.16,486.51,79.16Z"/>
+  </g>
+  <text x="136" y="276" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.1" fill="#e06500">XOOL AI ORCHESTRATION &amp; SHARED GEOMETRIC SPINE</text>
+  <text x="136" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.8" fill="#3f3832">Coordinates dedicated scan, solid, STEP-editing, verification, and manufacturing engines with zero data loss</text>
+  <rect x="1058" y="266" width="164" height="28" rx="7" fill="#ff7900" fill-opacity="0.11" stroke="#e06500" stroke-width="1"/>
+  <text x="1140" y="284" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700" fill="#b84d00">UNIFIED MEMORY</text>
+</svg>

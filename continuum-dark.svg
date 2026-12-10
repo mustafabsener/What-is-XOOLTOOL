@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="The XOOL TOOL Continuum: Physical Reality to AI Engineering Core to Production-Ready Solid">
+  <title>Closing the Gap Between Physical Parts and Intelligent CAD</title>
+  <defs>
+    <style>
+      .flow-dash { stroke-dasharray: 8 6; animation: flowMove 3.2s linear infinite; }
+      .node-breathe { animation: breathe 2.6s ease-in-out infinite; }
+      .node-breathe-2 { animation: breathe 2.6s ease-in-out 1.3s infinite; }
+      .packet-1 { animation: pktLeft 3.6s ease-in-out infinite; }
+      .packet-2 { animation: pktRight 3.6s ease-in-out 1.8s infinite; }
+      @keyframes flowMove { to { stroke-dashoffset: -56; } }
+      @keyframes breathe { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @keyframes pktLeft {
+        0% { transform: translateX(0px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(92px); opacity: 0; }
+      }
+      @keyframes pktRight {
+        0% { transform: translateX(0px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(92px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-dash, .node-breathe, .node-breathe-2, .packet-1, .packet-2 { animation: none !important; }
+      }
+    </style>
+    <linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c0f"/>
+      <stop offset="60%" stop-color="#141519"/>
+      <stop offset="100%" stop-color="#21160e"/>
+    </linearGradient>
+    <linearGradient id="cCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18191e"/>
+      <stop offset="100%" stop-color="#111216"/>
+    </linearGradient>
+    <linearGradient id="cCenter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#25180f"/>
+      <stop offset="100%" stop-color="#15161a"/>
+    </linearGradient>
+    <linearGradient id="cRail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff5500"/>
+      <stop offset="50%" stop-color="#ff7900"/>
+      <stop offset="100%" stop-color="#ff9a2e"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1276" height="336" rx="18" fill="url(#cBg)" stroke="#ff7900" stroke-opacity="0.48" stroke-width="1.8"/>
+
+  <!-- Section Header -->
+  <rect x="36" y="24" width="10" height="10" rx="2" fill="#ff7900"/>
+  <text x="56" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#ff7900">THE CONTINUUM  ·  REPLACING FRAGMENTED ENGINEERING SILOS WITH ONE UNIFIED LOOP</text>
+
+  <!-- Card 1: Physical Reality -->
+  <g>
+    <rect x="36" y="56" width="340" height="214" rx="14" fill="url(#cCard)" stroke="#2c2e36" stroke-width="1.4"/>
+    <rect x="52" y="56" width="64" height="3" rx="1.5" fill="#ff7900"/>
+    <text x="56" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#ffb366">01 · PHYSICAL REALITY</text>
+    <text x="56" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8f6f0">Raw Scans &amp; Existing Parts</text>
+
+    <!-- Point cloud / mesh icon graphic -->
+    <g transform="translate(206, 174)">
+      <polygon points="0,-36 42,-16 42,20 0,40 -42,20 -42,-16" fill="none" stroke="#9ca3af" stroke-width="1.3" stroke-dasharray="3 3"/>
+      <line x1="-42" y1="-16" x2="0" y2="6" stroke="#6b7280" stroke-width="1"/>
+      <line x1="42" y1="-16" x2="0" y2="6" stroke="#6b7280" stroke-width="1"/>
+      <line x1="0" y1="6" x2="0" y2="40" stroke="#6b7280" stroke-width="1"/>
+      <circle class="node-breathe" cx="0" cy="-36" r="3.2" fill="#ff7900"/>
+      <circle class="node-breathe-2" cx="-42" cy="-16" r="3" fill="#ff9a2e"/>
+      <circle class="node-breathe" cx="42" cy="-16" r="3" fill="#ff9a2e"/>
+      <circle class="node-breathe-2" cx="0" cy="6" r="3.2" fill="#ff7900"/>
+      <circle class="node-breathe" cx="-42" cy="20" r="2.8" fill="#9ca3af"/>
+      <circle class="node-breathe-2" cx="42" cy="20" r="2.8" fill="#9ca3af"/>
+    </g>
+    <text x="206" y="248" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9ca3af">3D scans, surface captures &amp; legacy parts</text>
+  </g>
+
+  <!-- Animated Conduit 1 -> 2 -->
+  <g>
+    <line class="flow-dash" x1="382" y1="163" x2="464" y2="163" stroke="#ff7900" stroke-width="2"/>
+    <circle class="packet-1" cx="384" cy="163" r="4.5" fill="#fff4e6" stroke="#ff7900" stroke-width="2"/>
+  </g>
+
+  <!-- Card 2: AI Engineering Core (Featured Centerpiece with Official Chameleon-X) -->
+  <g>
+    <rect x="470" y="50" width="340" height="226" rx="16" fill="url(#cCenter)" stroke="#ff7900" stroke-opacity="0.75" stroke-width="1.8"/>
+    <rect x="494" y="50" width="292" height="4" rx="2" fill="url(#cRail)"/>
+    <text x="640" y="82" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.1" fill="#ff7900">02 · XOOL AI ENGINEERING CORE</text>
+    <text x="640" y="108" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700" fill="#f8f6f0">Spatial &amp; Design-Intent Intelligence</text>
+
+    <!-- Orbiting Rings around Official Chameleon-X Symbol -->
+    <g>
+      <circle cx="640" cy="162" r="46" fill="none" stroke="#ff7900" stroke-opacity="0.4" stroke-width="1.3" stroke-dasharray="6 5"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 640 162" to="360 640 162" dur="24s" repeatCount="indefinite"/>
+    </g>
+    <circle cx="640" cy="162" r="36" fill="#0e0f13" fill-opacity="0.78" stroke="#ff9a2e" stroke-opacity="0.55" stroke-width="1.1"/>
+  <g transform="translate(613, 134) scale(0.09)">
+    <path fill="#f8f6f0" d="M293.84,330.31q-33.31,7.84-61.62,17.96l22.34,33.43c36,19.29,61.52,55.68,65.61,98.25l88.85,133.01h192.63l-207.74-311.02C364.16,311.96,330.9,321.59,293.84,330.31Z"/>
+    <path fill="#f8f6f0" d="M238.97,75.28c1.05-.22,2.1-.41,3.14-.61L192.63.59H0l96.74,144.83C137.23,110.73,186.02,86.34,238.97,75.28Z"/>
+    <path fill="#ff7900" d="M592.85,123.1C502.03,44.04,409.2,12.81,354.51.59c-19.61-4.38-35.11,16.58-25.17,34.04l34.49,60.64c2.16,3.8-1.41,8.31-5.6,7.05-39.86-12.02-79.57-10.31-114.25-3.07-82.89,17.3-154.24,69.89-196.3,143.38C-19.9,360.7,4.16,466.53,4.16,466.53c13.59,79.72,90.43,146.43,171.17,146.43,66.69,0,120.95-54.26,120.95-120.95,0-55.45-45.11-100.57-100.56-100.57-45.45,0-82.61,36.17-84.2,81.23-1.36,38.3,28.13,71.24,66.34,74.06,33.18,2.44,50.48-20.24,53.57-50.42,1.05-10.22-2.03-20.55-9.17-27.93-5.1-5.26-12.69-9.64-23.83-9.64,0,0,2.88,3.05,5.04,8.73,12.41,32.63-34.59,54.32-50.39,23.18-2.28-4.49-3.57-9.57-3.57-14.95,0-25.48,20.73-46.21,46.21-46.21,34.47,0,62.51,28.05,62.51,62.52,0,45.71-37.19,77.34-82.9,77.34-59.76,0-99.16-43.06-99.16-102.82h0c-.27-34.28,26.19-116.29,212.05-160.05,223.56-52.64,303.83-138.18,303.83-138.18C606.25,156.72,606.67,135.13,592.85,123.1ZM486.51,79.16c21.56,0,39.04,17.48,39.04,39.04s-17.48,39.05-39.04,39.05-39.05-17.48-39.05-39.05S464.94,79.16,486.51,79.16Z"/>
+  </g>
+    <text x="640" y="252" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#d4d4d8">Grounds AI decisions in physical truth</text>
+  </g>
+
+  <!-- Animated Conduit 2 -> 3 -->
+  <g>
+    <line class="flow-dash" x1="816" y1="163" x2="898" y2="163" stroke="#ff7900" stroke-width="2"/>
+    <circle class="packet-2" cx="818" cy="163" r="4.5" fill="#fff4e6" stroke="#ff7900" stroke-width="2"/>
+  </g>
+
+  <!-- Card 3: Production-Ready Solid -->
+  <g>
+    <rect x="904" y="56" width="340" height="214" rx="14" fill="url(#cCard)" stroke="#2c2e36" stroke-width="1.4"/>
+    <rect x="920" y="56" width="64" height="3" rx="1.5" fill="#22c55e"/>
+    <text x="924" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#4ade80">03 · PRODUCTION-READY CAD</text>
+    <text x="924" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8f6f0">Editable Solids &amp; Verified Quality</text>
+
+    <!-- Shaded CAD solid graphic -->
+    <g transform="translate(1074, 174)" stroke-linejoin="round">
+      <polygon points="0,-36 42,-16 0,6 -42,-16" fill="#ff9a2e" fill-opacity="0.38" stroke="#ff9a2e" stroke-width="1.7"/>
+      <polygon points="-42,-16 0,6 0,40 -42,20" fill="#ff7900" fill-opacity="0.28" stroke="#ff7900" stroke-width="1.6"/>
+      <polygon points="42,-16 0,6 0,40 42,20" fill="#ff7900" fill-opacity="0.16" stroke="#ff7900" stroke-width="1.6"/>
+      <ellipse cx="0" cy="-16" rx="15" ry="8" fill="#0e0f13" stroke="#ffb366" stroke-width="1.8"/>
+      <circle class="node-breathe" cx="34" cy="-24" r="9" fill="#22c55e" fill-opacity="0.22" stroke="#22c55e" stroke-width="1.4"/>
+      <path d="M30,-24 L33,-21 L39,-27" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <text x="1074" y="248" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9ca3af">Editable CAD solids, STEP &amp; quality proof</text>
+  </g>
+
+  <!-- Bottom Contrast Bar -->
+  <rect x="36" y="288" width="1208" height="34" rx="8" fill="#0e0f13" fill-opacity="0.75" stroke="#2c2e36" stroke-width="1"/>
+  <text x="56" y="309" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" fill="#9ca3af">TRADITIONAL STACK: 4–5 disconnected desktop suites &amp; manual file handoffs</text>
+  <text x="1224" y="309" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" fill="#ff7900">XOOL TOOL: ONE COHESIVE ENVIRONMENT  ✓</text>
+</svg>

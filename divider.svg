@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="28" viewBox="0 0 1280 28" role="presentation">
+  <defs>
+    <style>
+      .orb-run { animation: orbTravel 6s ease-in-out infinite; }
+      .center-gem { animation: gemPulse 2.4s ease-in-out infinite; }
+      @keyframes orbTravel {
+        0% { transform: translateX(-140px); opacity: 0; }
+        15% { opacity: 0.9; }
+        85% { opacity: 0.9; }
+        100% { transform: translateX(1320px); opacity: 0; }
+      }
+      @keyframes gemPulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .orb-run, .center-gem { animation: none !important; }
+      }
+    </style>
+    <linearGradient id="divLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7900" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#ff7900" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#ff9a2e" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#ff7900" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff7900" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4e6" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#ff7900" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff7900" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <line x1="20" y1="14" x2="1260" y2="14" stroke="url(#divLine)" stroke-width="1.5"/>
+  <rect class="orb-run" x="0" y="6" width="120" height="16" fill="url(#orbGlow)"/>
+  <polygon class="center-gem" points="640,5 649,14 640,23 631,14" fill="#ff7900"/>
+  <polygon points="640,9 645,14 640,19 635,14" fill="#fff4e6"/>
+</svg>
