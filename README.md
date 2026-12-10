@@ -1,17 +1,17 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/hero-light.svg" />
-  <img alt="XOOL TOOL — Every Physical Part Carries Its Design. XOOL TOOL Reads It Back." src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/hero-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/hero-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/hero-light.svg?v=2" />
+  <img alt="XOOL TOOL — Every Physical Part Carries Its Design. XOOL TOOL Reads It Back." src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/hero-dark.svg?v=2" width="100%" />
 </picture>
 
 <br />
 
 <p align="center">
-  <a href="https://tool.xool.net"><img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/btn-tool.svg" height="38" alt="tool.xool.net" /></a>
+  <a href="https://tool.xool.net"><img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/btn-tool.svg?v=2" height="40" alt="tool.xool.net" /></a>
   &nbsp;&nbsp;
-  <a href="https://xool.net"><img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/btn-xool.svg" height="38" alt="xool.net" /></a>
+  <a href="https://xool.net"><img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/btn-xool.svg?v=2" height="40" alt="xool.net" /></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg?v=2" alt="" width="100%" />
 </p>
 
 ## What is XOOL TOOL?
@@ -37,14 +37,14 @@ Where traditional workflows force hardware teams to bounce across four or five d
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/continuum-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/continuum-light.svg" />
-  <img alt="The XOOL TOOL Continuum — Physical Reality to AI Engineering Core to Production-Ready CAD" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/continuum-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/continuum-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/continuum-light.svg?v=2" />
+  <img alt="The XOOL TOOL Continuum — Physical Reality to AI Engineering Core to Production-Ready CAD" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/continuum-dark.svg?v=2" width="100%" />
 </picture>
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg?v=2" alt="" width="100%" />
 </p>
 
 ## Modular Multi-Engine Ecosystem & Vision
@@ -61,14 +61,14 @@ Where traditional workflows force hardware teams to bounce across four or five d
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/engines-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/engines-light.svg" />
-  <img alt="XOOL TOOL Modular Multi-Engine Architecture" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/engines-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/engines-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/engines-light.svg?v=2" />
+  <img alt="XOOL TOOL Modular Multi-Engine Architecture" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/engines-dark.svg?v=2" width="100%" />
 </picture>
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg?v=2" alt="" width="100%" />
 </p>
 
 ## Closed-Loop Engineering Intelligence
@@ -81,14 +81,14 @@ Instead of blind one-shot output, XOOL TOOL pairs spatial AI reasoning with dete
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/pipeline-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/pipeline-light.svg" />
-  <img alt="XOOL TOOL Closed-Loop Autonomous Pipeline" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/pipeline-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/pipeline-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/pipeline-light.svg?v=2" />
+  <img alt="XOOL TOOL Closed-Loop Autonomous Pipeline" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/pipeline-dark.svg?v=2" width="100%" />
 </picture>
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg?v=2" alt="" width="100%" />
 </p>
 
 ## Adaptive by Nature — One Core, Multiple Ways to Work
@@ -103,14 +103,14 @@ Like the **chameleon** forming the **`X`** in the official **XOOL** emblem, **XO
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/experience-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/experience-light.svg" />
-  <img alt="Adaptive Workflows — Autonomous Control Desk, Professional Studio, and Automated Industrial Pipeline" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/experience-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/experience-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/experience-light.svg?v=2" />
+  <img alt="Adaptive Workflows — Autonomous Control Desk, Professional Studio, and Automated Industrial Pipeline" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/experience-dark.svg?v=2" width="100%" />
 </picture>
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg?v=2" alt="" width="100%" />
 </p>
 
 ## Data Sovereignty & Industrial Domains
@@ -121,23 +121,23 @@ Hardware intellectual property is irreplaceable. **XOOL TOOL** is designed from 
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/vault-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/vault-light.svg" />
-  <img alt="Local-First Data Sovereignty and Target Industrial Domains" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/vault-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/vault-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/vault-light.svg?v=2" />
+  <img alt="Local-First Data Sovereignty and Target Industrial Domains" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/vault-dark.svg?v=2" width="100%" />
 </picture>
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/divider.svg?v=2" alt="" width="100%" />
 </p>
 
-## Why Is XOOL TOOL Not Open Source?
+## Why We Don't Publish XOOL TOOL
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-light.svg" />
-  <img alt="Private In-House Engineering Instrument — Not Open Source, Not For Sale, Not For Rent" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-light.svg?v=2" />
+  <img alt="Why We Don't Publish XOOL TOOL — $2,500+ AI Investment, 400+ Real-World Scans, 1,000+ Broken STLs" src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/exclusivity-dark.svg?v=2" width="100%" />
 </picture>
 </div>
 
@@ -146,20 +146,22 @@ Hardware intellectual property is irreplaceable. **XOOL TOOL** is designed from 
 > [!WARNING]
 > **Closed-Source & Personal-Use Notice — Please Read**
 >
-> - **Significant R&D & Financial Investment:** Designing, engineering, and continuously advancing **XOOL TOOL** has already required **over $1,000+ USD in direct AI development and compute expenditures**, alongside hundreds of hours of dedicated independent engineering — and active development continues every day.
-> - **Why It Is Not Released for Free:** After investing substantial personal capital, research, and relentless effort to build an industrial-grade platform of this caliber, releasing it as free open-source software — allowing others to access, replicate, or benefit from that work without contributing a fraction of the effort — is intentionally off the table.
-> - **Not for Sale · Not for Rent · Personal Use Only:** **XOOL TOOL** is **not** a commercial product. It is **not for sale, not available for rent, and not open to licensing or subscription**. The software exists strictly as a **private, personal in-house engineering instrument** built for my own workflows under [**XOOL**](https://xool.net).
+> - **Over \$2,500+ USD in Direct AI R&D Investment:** Building and continuously advancing **XOOL TOOL** into a professional-grade engineering pipeline has already required **more than \$2,500+ USD in direct AI development and compute costs** — and active development continues every single day.
+> - **Multi-Model Frontier AI Engineering:** To engineer, benchmark, and refine this pipeline at an industrial standard, specialized sub-models across leading AI ecosystems — including **ChatGPT**, **Claude**, **Gemini**, **DeepSeek**, **Grok**, **Qwen**, **Llama**, **Kimi**, **GLM**, and **MiniMax** — have been, and continue to be, actively utilized.
+> - **Battle-Tested on Real-World Data:** The system has been — and continues to be — continuously optimized and stress-tested across **400+ real-world 3D scan datasets** and **1,000+ corrupted / broken STL files**.
+> - **Protecting Earned Craftsmanship:** After pouring substantial personal capital, extensive research, and relentless effort into creating an instrument of this caliber, releasing it for free — allowing others to access, clone, or capitalize on it effortlessly without putting in the work — is intentionally off the table.
+> - **Not for Sale · Not for Rent · Personal Use Only:** **XOOL TOOL** is **not** a commercial product. It is **not for sale, not available for rent, and not open to licensing or subscriptions**. It is developed and maintained strictly as a **private, personal in-house tool** under [**XOOL**](https://xool.net).
 >
-> *This repository serves exclusively as a public showcase introducing the vision and architecture of the project — no source code, binaries, or access licenses are distributed here.*
+> *This repository serves exclusively as a public showcase introducing XOOL TOOL — no source code, binaries, or licenses are distributed here.*
 
 <br />
 
 <div align="center">
 <a href="https://tool.xool.net">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/footer-light.svg" />
-  <img alt="XOOL TOOL — Scan. Measure. Build." src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/footer-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/footer-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/footer-light.svg?v=2" />
+  <img alt="XOOL TOOL — Scan. Measure. Build." src="https://raw.githubusercontent.com/mustafabsener/What-is-XOOLTOOL/assets/footer-dark.svg?v=2" width="100%" />
 </picture>
 </a>
 </div>
